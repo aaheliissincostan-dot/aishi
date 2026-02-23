@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>it's my love's birthday <3333</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background: pink;
+      background-image: url("https://i.pinimg.com/originals/77/9f/da/779fda8ecb6a3f98d1dfcfc93d0d75f7.png");
+      text-align: center;
+      font-family: Quicksand;
+      color: #ff2f92;
+    }
+
+    h1 {
+      font-family: Pacifico;
+      font-size: 40px;
+    }
+
+    .box {
+      background: #ffe6f0;
+      margin: 30px auto;
+      padding: 25px;
+      width: 80%;
+      max-width: 500px;
+      border-radius: 25px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #ff7eb9;
+      border: none;
+      border-radius: 20px;
+      color: white;
+      font-size: 16px;
+      margin: 10px;
+      cursor: pointer;
+    }
+
+    #noBtn {
+      position: relative;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- MUSIC (DON'T TOUCH) -->
+<audio autoplay loop>
+  <source src="music/birthday.mp3">
+</audio>
+
+<h1>it's my love's birthday 🎀</h1>
+
+<!-- HOME PAGE -->
+<div class="box" id="home">
+  <img src="images/home.jpg">
+  <p>happy birthday aishi 🫶</p>
+  <button onclick="start()">let's start yayayay</button>
+</div>
+
+<!-- QUESTION 1 -->
+<div class="box hidden" id="q1">
+  <p>will you score 90 above in your icse examinations? </p>
+
+  <button onclick="next('q2')">yesssss</button>
+  <button id="noBtn" onmouseover="runAway()">nooo</button>
+</div>
+
+<!-- QUESTION 2  -->
+ <div class="box hidden" id="q2">
+  <p>will you always stay by my side? pretty please?</p>
+  <button onclick="next('game')">yesssss of course</button>
+  <button onmouseover="runAway(this)">nooo i won't</button>
+</div>
+<!-- GAME -->
+<div class="box hidden" id="game">
+  <p> okay now list all your good qualities!! </p>
+  <input placeholder="you have so many of themmm💗 just mention any one ">
+  <br><br>
+  <button onclick="next('answers')">sumbit karo ab</button>
+</div>
+
+<!-- ANSWERS (YOU CAN EDIT THIS LIST) -->
+<div class="box hidden" id="answers">
+  <p> i hope you got atleast one correct</p>
+  <p> 1. observant
+2. SUPER DUPER intelligent
+3. emotionally deep (even if she hides it)
+4. logical in a calming way
+5. thoughtful with her words
+6. selective about people, in a good way
+7. loyal to those she lets in
+8. sharp sense of humor
+9. unintentionally funny
+10. intentionally funny too
+11. good at reading between the lines
+12. strong inner world
+13. aesthetically aware
+14. effortlessly dark academia
+15. has great taste in books
+16. do i even need to say anything abouut your canvas skills?
+17. emotionally attached to fictional things
+18. cries over inanimate objects (the scissors are iconic)
+19. goated taste in food
+20. values depth over noise
+21. excellent at english (that's so attractive)
+22. real good vocabulary
+23. types in lowercase
+24. loves  coffee (twinnnnnn)
+25. doesn't like men (wlw)
+26. OMG AWESOME MUSIC TASTE
+27. very aaron warner coded
+28. knows what suits her
+29. good listener
+30. infj
+31. appreciates bitterness (literally and metaphorically)
+32. fashion expert
+33. realistic
+34. a literal diva
+35. doesn’t sugarcoat unnecessarily
+36. emotionally sincere
+37. VERY PRETTYYYYYYYYYYYY
+38. loves pinterest
+39. smells good
+40. not easily influenced
+41. intellectual philosopher coded
+42. YOU'RE BATMAN
+43. values intelligence
+44. very quiet (i love that)
+45. excellent with swords
+46. remembers small details
+47. W HAIR
+48. handwriting is so slay
+49. serious when it matters
+50. playful when comfortable
+51. emotionally safe for close people
+52. respects boundaries
+53. expects mutual respect
+54. doesn’t fake emotions
+55. likes animals
+56. always wins declamation competitions
+57. loud voice (very goated)
+58. scares everyone
+59. perceptive about people
+60. most likely to win debates
+61. has strong opinions
+62. open to changing them with logic
+63. has potential to be a leader (if you know you know)
+64. independent
+65. emotionally selective
+66. values quality over quantity
+67. book-smart
+68. emotionally literate
+69. appreciates meaningful conversations
+70. not afraid of solitude
+71. enjoys her own company
+72. creative in subtle ways
+73. expressive through taste and choices
+74. intellectually curious
+75. ambitious
+76. patient
+77. very adorable
+78. dry wit
+79. excellent comedic timing
+80. understands irony
+81. VERY LOYALLLLL
+82. morally grounded
+83. knows how to make me happy
+84. is a flirt sometimes?
+85. w sticker collection
+86. kuchupuchu
+87. idealistic
+88. loves me
+89. emotionally honest with herself
+90. doesn’t seek validation
+91. scary resting face
+92. introspective without being self-absorbed
+93. balanced between logic and emotion
+94. reminds me of mark antony
+95. has extravagant dreamns
+96. comforting to be around
+97. intellectually stimulating
+98. emotionally real
+99. very photogenic
+10  genuinely good at heart
+  <button onclick="next('photos')">continue 🎀</button>
+</div>
+
+<!-- SLIDESHOW -->
+<div class="box hidden" id="photos">
+  <img id="slide" src="images/pic1.jpg">
+  <p>
+    happy birthday my love 💗  
+   thank you for always sticking by my side and god, you are 16 now. 8 year old versions of us would've been delighted if they knew our friendship still persists, though yes i admit we do not speak much however, that is alright because you and i both know we will always have each other's backs. it is lamenting that you can not even enjoy your special day because of the stupid exams but i know you will perfrom exceptionally well. i have full 100% faith in you, you are the zoro to my luffy and without you, i am lost (did ypou understand the irony??). you know you are so pretty right?? like very very pretty, you are the perfect epitome of the word "pretty", and trust me, i am not glazing. you are so goated, you are so cool, you da real art. you have been my northern start since eighjt freaking years and i cannot thank you enough for so many wonderful memories i will alwyas cherish, i am so glad that i mustered up the confidence to talk to you. best decision of my life fr. you have taught me what a genuine frienship is, my mother absolutely adores you and honestly, i can see why. 
+   i love you. loads. i do not even have words to articualte what you mean to me at this point. i am so excited to have you as my classmate again omg it is going to be so much fun, i cannot waittttt. i am just  yapping at this point. it is rather difficult to type on a keyboard. i am sorry if you encounter any errors. 
+  </p>
+</div>
+
+<script>
+  let slides = ["images/pic1.jpg", "images/pic2.jpg", "images/pic3.jpg", "images/pic4.jpg", "images/pic5.jpg", "images/pic6.jpg"];
+  let index = 0;
+
+  function start() {
+    document.getElementById("home").classList.add("hidden");
+    document.getElementById("q1").classList.remove("hidden");
+  }
+
+  function next(id) {
+    document.querySelectorAll(".box").forEach(b => b.classList.add("hidden"));
+    document.getElementById(id).classList.remove("hidden");
+  }
+
+  function runAway() {
+    let btn = document.getElementById("noBtn");
+    btn.style.left = Math.random() * 100 + "px";
+    btn.style.top = Math.random() * 50 + "px";
+  }
+
+  setInterval(() => {
+    let slide = document.getElementById("slide");
+    if (!slide) return;
+    index = (index + 1) % slides.length;
+    slide.src = slides[index];
+  }, 2000);
+</script>
+
+</body>
+</html>
